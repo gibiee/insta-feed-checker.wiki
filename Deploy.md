@@ -9,3 +9,5 @@
 
 ### Upload to pypi
 `python -m twine upload dist/*`
+- username : `__token__`
+- password : API token
